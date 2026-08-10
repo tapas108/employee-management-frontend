@@ -1,0 +1,37 @@
+<div class="dashboard-container">
+
+    <div class="navbar">
+
+        <h2>Employee Management System</h2>
+
+        <button (click)="logout()">
+            Logout
+        </button>
+
+    </div>
+
+    <div class="dashboard-card">
+
+        <h1>Welcome</h1>
+
+        <p>You have successfully logged in.</p>
+
+        <div class="profile">
+
+            <h3>User Information</h3>
+
+            @if(user){
+
+            <p>Name : {{user.name}}</p>
+
+            <p>Email : {{user.email}}</p>
+
+            <p>Role : {{user.role}}</p>
+
+            }
+
+        </div>
+
+    </div>
+
+</div>
